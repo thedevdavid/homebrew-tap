@@ -1,6 +1,6 @@
 cask "sage-app" do
-  version "0.3.2"
-  sha256 "812e314e68171a45d923d66f53cb9faf928b8c7dccd10a2b10fda53d8a5f1a50"
+  version "0.3.3"
+  sha256 "d8e00f2a4c24ee7724eb13891985f58dad4d883043be809355ba3a361449747d"
 
   url "https://github.com/thedevdavid/sage/releases/download/v#{version}/sage.app.zip"
   name "sage"
