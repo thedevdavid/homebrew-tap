@@ -5,27 +5,27 @@
 class Second < Formula
   desc "Second companion command-line client"
   homepage "https://2nd.thedevdavid.com"
-  version "2.13.0"
+  version "2.14.0"
 
   on_macos do
     on_arm do
       url "https://github.com/thedevdavid/homebrew-tap/releases/download/second-v#{version}/second-bun-darwin-arm64.tar.gz"
-      sha256 "97ef2ddf63cbc73ac2aab1d60401fafce31fd0ab21a4b9a519470245f4279a3b"
+      sha256 "0fd376b5152b78cfb55275212574f499ae225fa6fcf21ca94688b127eabb43cb"
     end
     on_intel do
       url "https://github.com/thedevdavid/homebrew-tap/releases/download/second-v#{version}/second-bun-darwin-x64.tar.gz"
-      sha256 "240cfb833ba220e9882a5c6286839e8b64b4c653c37490a649dfe05431603ab9"
+      sha256 "3fea5eaf12f7461a78096524de20dfc662bec66793a4080cfe4e616cf8b1aa86"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/thedevdavid/homebrew-tap/releases/download/second-v#{version}/second-bun-linux-arm64.tar.gz"
-      sha256 "685a220f3b1382fd4523be6211b440f007529412d194787ca23ca80573b6ca43"
+      sha256 "72a6f7cf4098b7c7880cb3e6f9cb221912e40820dda819dfdae29c9862bb9850"
     end
     on_intel do
       url "https://github.com/thedevdavid/homebrew-tap/releases/download/second-v#{version}/second-bun-linux-x64.tar.gz"
-      sha256 "1b3450c1e2259f10f2fdfa54ff989437fcdd86696f748218a765dd57e8559be7"
+      sha256 "70adf1b86948f6e180b437ce2e04736606bee6b47fa6cb25abfadfdf12a4c3ef"
     end
   end
 
