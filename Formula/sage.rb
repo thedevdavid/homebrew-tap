@@ -1,8 +1,8 @@
 class Sage < Formula
   desc "Local-only LLM usage tracker (API keys + subscriptions)"
   homepage "https://github.com/thedevdavid/sage"
-  url "https://github.com/thedevdavid/sage/archive/refs/tags/v0.3.3.tar.gz"
-  sha256 "7335fc95600ad1fde129b3a19c92b71b7e46a4096fde6b378d4075ae03621ab0"
+  url "https://github.com/thedevdavid/sage/archive/refs/tags/v0.3.4.tar.gz"
+  sha256 "474743d90f6b38c0fb3390cb0effe54d1eb4e4562938605225ff2d523a3f57c8"
   license "MIT"
 
   depends_on "node"
